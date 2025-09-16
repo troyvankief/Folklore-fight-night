@@ -1,1 +1,1 @@
-# Folklore-fight-night
+# Folklore Fight Night - Next.js Starter\n\nReady to deploy.
